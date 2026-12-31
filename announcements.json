@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-30-free-for-everyone",
+    "date": "2026-12-30",
+    "title": "CloakYourSecrets is now free for everyone",
+    "body": "Our browser application is now free for personal, commercial, educational and institutional use, aligned with Red5Sorcery Data Sculptor (DS-Web). All three capacity tiers, up to 40 MB, remain available without accounts, subscriptions, paid feature restrictions or mandatory donations.\n\nYour files are processed locally in your browser. Proprietary source-code access and licensing remain separate, and donations are entirely voluntary. See More → Licensing for the current terms."
+  },
+  {
     "id": "2026-12-30-two-carrier-validation",
     "date": "2026-12-30",
     "title": "Privacy Beyond Encryption: New Research Results",
@@ -13,6 +19,6 @@
     "id": "2026-11-26-upgrade",
     "date": "2026-11-26",
     "title": "Welcome to the new CloakYourSecrets.com!",
-    "body": "We're delighted to introduce the next generation of CloakYourSecrets, featuring a redesigned workspace, drag-and-drop file selection, improved guidance and support for ZIP archives of up to 40 MB. All three capacity tiers are free for personal use, without accounts or unlock files. Your ZIP archives, images and author notes are processed locally in your web browser, never uploaded to a server. Your multimedia diary. Your files. Your choice."
+    "body": "We're delighted to introduce the next generation of CloakYourSecrets, featuring a redesigned workspace, drag-and-drop file selection, improved guidance and support for ZIP archives of up to 40 MB. At launch all three tiers were free for personal use; from 30 December 2026, all tiers are free for everyone, including commercial, educational and institutional users, without accounts or unlock files. Your ZIP archives, images and author notes are processed locally in your web browser, never uploaded to a server. Your multimedia diary. Your files. Your choice."
   }
 ]
