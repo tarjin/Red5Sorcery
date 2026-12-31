@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-30-linux-bundle-preview",
+    "date": "2026-12-30",
+    "title": "Coming soon: CloakYourSecrets Linux Bundle",
+    "body": "We are planning two new local editions: CYS-PortableWeb, a standalone locally hosted browser application, and CYS-CLI, a command-line edition designed for autonomous AI agents, automation and human users.\n\nThe introductory price is $100 CAD for both editions under a perpetual licence (one-time purchase). Native Linux and Windows through WSL2 are planned, subject to qualification. The public browser application remains free for everyone.\n\nSee More → Linux Bundle — AI Agents & PortableWeb. Purchase inquiries are disabled until the bundle is ready; no purchases or reservations are being accepted."
+  },
+  {
     "id": "2026-12-30-free-for-everyone",
     "date": "2026-12-30",
     "title": "CloakYourSecrets is now free for everyone",
