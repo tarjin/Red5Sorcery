@@ -1,5 +1,11 @@
 [
   {
+    "id": "2026-12-30-two-carrier-validation",
+    "date": "2026-12-30",
+    "title": "Privacy Beyond Encryption: New Research Results",
+    "body": "Following today's NSA advisory on emerging cryptographic risks, we completed a new validation study of CloakYourSecrets' two-image architecture.\n\nAll 27 archive recovery tests passed, and all 18 tested invalid or incomplete image combinations were rejected.\n\nOur approach provides an additional layer of privacy through information separation and concealment, complementing rather than replacing encryption.\n\nOur security documentation and illustrated Help guide have been updated to reflect these findings and their limitations.\n\nLearn more: https://cloakyoursecrets.com/press/#security-model"
+  },
+  {
     "id": "2026-11-26-upgrade",
     "date": "2026-11-26",
     "title": "Welcome to the new CloakYourSecrets.com!",
